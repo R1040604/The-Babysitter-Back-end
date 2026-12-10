@@ -17,5 +17,8 @@
   "bugs": {
     "url": "https://github.com/R1040604/The-Babysitter-Back-end/issues"
   },
-  "homepage": "https://github.com/R1040604/The-Babysitter-Back-end#readme"
+  "homepage": "https://github.com/R1040604/The-Babysitter-Back-end#readme",
+  "dependencies": {
+    "express": "^5.3.0"
+  }
 }
